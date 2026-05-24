@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 
 use syn::{
-    parse_quote, Attribute, Expr, Fields, Ident, ItemEnum, Path, Result, Type, WherePredicate,
+    Attribute, Expr, Fields, Ident, ItemEnum, Path, Result, Type, WherePredicate,
 };
 
 use super::{

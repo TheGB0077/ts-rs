@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-use syn::{parse_quote, Attribute, Expr, Fields, Ident, Path, Result, Type, WherePredicate};
+use syn::{Attribute, Expr, Fields, Ident, Path, Result, Type, WherePredicate};
 
 use super::{
     parse_assign_expr, parse_assign_from_str, parse_assign_inflection, parse_bound, parse_concrete,
