@@ -39,6 +39,8 @@ tokio-impl = ["tokio"]
 jiff-impl = ["jiff"]
 arrayvec-impl = ["arrayvec"]
 astrolabe-impl = ["dep:astrolabe"]
+surrealdb-impl = ["surrealdb-types"]
+companion-crate = ["ts-rs-macros/companion-crate"]
 
 [dev-dependencies]
 serde = { version = "1.0", features = ["derive"] }
