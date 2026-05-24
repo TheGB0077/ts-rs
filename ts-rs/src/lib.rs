@@ -158,8 +158,6 @@ mod export;
 mod jiff;
 #[cfg(feature = "serde-json-impl")]
 mod serde_json;
-#[cfg(feature = "surrealdb-impl")]
-mod surrealdb;
 #[cfg(feature = "tokio-impl")]
 mod tokio;
 
