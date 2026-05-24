@@ -79,7 +79,7 @@ impl EnumAttr {
     pub fn crate_rename(&self) -> Path {
         self.crate_rename
             .clone()
-            .unwrap_or_else(|| parse_quote!(::ts_rs))
+            .unwrap_or_else(super::default_crate_path)
     }
 }
 
@@ -259,7 +259,7 @@ impl ContainerAttr for EnumAttr {
     fn crate_rename(&self) -> Path {
         self.crate_rename
             .clone()
-            .unwrap_or_else(|| parse_quote!(::ts_rs))
+            .unwrap_or_else(super::default_crate_path)
     }
 }
 
