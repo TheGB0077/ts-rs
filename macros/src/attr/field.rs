@@ -195,6 +195,10 @@ impl_parse! {
             parse_assign_str(input)?;
             out.0.using_serde_with = true;
         },
+        "serialize_with" => {
+            parse_assign_str(input)?;
+            out.0.using_serde_with = true;
+        },
     }
 }
 
