@@ -19,11 +19,11 @@ mod variant;
 
 /// Returns the default crate path used in generated code.
 /// When the `companion-crate` feature is enabled, the derive macro generates
-/// code that references `::axfetchum` instead of `::ts_rs`, allowing consuming
-/// crates to use ts-rs through axfetchum without a direct dependency.
+/// code that references `::axotyped` instead of `::ts_rs`, allowing consuming
+/// crates to use ts-rs through axotyped without a direct dependency.
 pub(crate) fn default_crate_path() -> Path {
     #[cfg(feature = "companion-crate")]
-    return syn::parse_quote!(::axfetchum);
+    return syn::parse_quote!(::axotyped);
     #[cfg(not(feature = "companion-crate"))]
     syn::parse_quote!(::ts_rs)
 }
